@@ -5,6 +5,8 @@ on:
     paths:
       - 'nightfall-android/**'
       - '.github/workflows/build-nightfall.yml'
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 jobs:
   build:
